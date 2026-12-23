@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f5f0e8;
+  --color-paper-2: #ece5d9;
+  --color-card: #fffdf9;
+  --color-ink: #231f1b;
+  --color-ink-2: #5c5349;
+  --color-ink-3: #8f857a;
+  --color-line: #ddd4c6;
+  --color-accent: #b8553a;
+  --color-accent-2: #9a4530;
+  --color-sage: #5f7462;
+  --color-gold: #b08d57;
+  --font-sans: "Heebo", system-ui, sans-serif;
+  --font-display: "Frank Ruhl Libre", "David Libre", serif;
+  --shadow-page: 0 1px 2px rgba(35, 31, 27, 0.08), 0 12px 32px -8px rgba(35, 31, 27, 0.25);
+}
+
+html, body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+body {
+  background-image: radial-gradient(rgba(35, 31, 27, 0.035) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+::selection { background: #e9c7b9; }
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-[15px] font-medium transition-all duration-150 select-none disabled:opacity-40 disabled:pointer-events-none;
+}
+.btn-primary { @apply btn bg-ink text-paper hover:bg-accent; }
+.btn-accent { @apply btn bg-accent text-white hover:bg-accent-2; }
+.btn-ghost { @apply btn border border-line bg-card text-ink hover:border-ink; }
+.chip {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-card px-3.5 py-1.5 text-sm text-ink-2 transition hover:border-ink-2 cursor-pointer;
+}
+.chip[data-on="true"] { @apply border-ink bg-ink text-paper; }
+.field {
+  @apply w-full rounded-lg border border-line bg-card px-3 py-2 text-[15px] outline-none focus:border-ink;
+}
+.label { @apply mb-1.5 block text-xs font-medium tracking-wide text-ink-3; }
+.panel-title { @apply mb-2 text-[11px] font-semibold tracking-[0.12em] text-ink-3; }
+.icon-btn {
+  @apply inline-flex h-9 w-9 items-center justify-center rounded-lg text-ink-2 transition hover:bg-paper-2 hover:text-ink disabled:opacity-30 disabled:pointer-events-none;
+}
+.icon-btn[data-on="true"] { @apply bg-ink text-paper; }
+
+input[type="range"] { accent-color: var(--color-accent); }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}

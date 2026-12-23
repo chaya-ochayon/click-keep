@@ -1,0 +1,55 @@
+const P: Record<string, string> = {
+  upload: "M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3",
+  trash: "M4 7h16M10 11v6m4-6v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3",
+  undo: "M9 14 4 9l5-5M4 9h10.5a5.5 5.5 0 0 1 0 11H11",
+  redo: "m15 14 5-5-5-5m5 5H9.5a5.5 5.5 0 0 0 0 11H13",
+  text: "M5 6V4h14v2M12 4v16m-3 0h6",
+  image: "M4 5h16v14H4zM4 16l5-5 4 4 3-3 4 4M15.5 9.5h.01",
+  shape: "M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z",
+  crop: "M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14",
+  up: "M12 19V5m-6 6 6-6 6 6",
+  down: "M12 5v14m6-6-6 6-6-6",
+  top: "M5 4h14M12 20V8m-5 5 5-5 5 5",
+  bottom: "M5 20h14M12 4v12m5-5-5 5-5-5",
+  download: "M12 4v12m0 0-4.5-4.5M12 16l4.5-4.5M4 20h16",
+  save: "M5 4h11l3 3v13H5zM8 4v5h7V4M8 20v-6h8v6",
+  plus: "M12 5v14M5 12h14",
+  x: "M6 6l12 12M18 6 6 18",
+  check: "m5 12.5 4.5 4.5L19 7.5",
+  refresh: "M20 11a8 8 0 0 0-14.6-4.5M4 4v4h4m-4 5a8 8 0 0 0 14.6 4.5M20 20v-4h-4",
+  arrowLeft: "M19 12H5m6-6-6 6 6 6",
+  arrowRight: "M5 12h14m-6-6 6 6-6 6",
+  copy: "M8 8h11v11H8zM5 16V5h11",
+  palette: "M12 3a9 9 0 1 0 0 18c1.1 0 1.5-.9 1.2-1.7-.4-1 .3-2.3 1.4-2.3H17a4 4 0 0 0 4-4c0-5-4-10-9-10zM7.5 11h.01M10 7h.01M15 7.5h.01",
+  frame: "M3 3h18v18H3zM7 7h10v10H7z",
+  lock: "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3",
+  unlock: "M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 6.8-1.2",
+  alignRight: "M20 4v16M8 8h9M5 14h12",
+  alignCenterH: "M12 3v18M7 8h10M5 14h14",
+  alignLeft: "M4 4v16M7 8h9M7 14h12",
+  alignTop: "M4 4h16M8 7v9M14 7v12",
+  alignMiddle: "M3 12h18M8 7v10M14 5v14",
+  alignBottom: "M4 20h16M8 8v9M14 5v12",
+  warn: "M12 9v4m0 4h.01M10.3 3.9 2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z",
+  home: "M4 11 12 4l8 7v9h-5v-6H9v6H4z",
+  rotate: "M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5",
+  flipH: "M12 3v3m0 3v2m0 2v2m0 3v3M9 6v12H3zM15 6v12h6z",
+  grid: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
+  chevron: "m6 9 6 6 6-6",
+  chevronLeft: "m14 6-6 6 6 6",
+  chevronRight: "m10 6 6 6-6 6",
+  font: "M3 19 8.5 5h1L15 19M5 14.500h8M16 19v-4.500a2.500 2.500 0 0 1 5 0V19m-5-2.500h5",
+  layers: "m12 3 9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5",
+  brush: "M20 4c-5 1-9 5-11 9l2.500 2.500c4-2 8-6 8.500-11.500zM8.500 14c-3 0-3 3-5.500 4.500 3 1.500 7.500 1 8-2.500",
+  blur: "M12 3s6 6.500 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11zM9.500 14.500a2.500 2.500 0 0 0 2.500 2.500",
+  spacing: "M4 4v16M20 4v16M8 12h8m-6-2.500L8 12l2 2.500m4-5 2 2.500-2 2.500",
+  sparkle: "M12 3v4m0 10v4M3 12h4m10 0h4M6 6l2.5 2.5m7 7L18 18M6 18l2.5-2.5m7-7L18 6",
+};
+
+export function Icon({ name, size = 18, className = "", stroke = 1.7 }: { name: keyof typeof P | string; size?: number; className?: string; stroke?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={stroke} strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden>
+      <path d={P[name] ?? ""} />
+    </svg>
+  );
+}
