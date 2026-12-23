@@ -198,6 +198,7 @@ ${runtime.replace(/<\/script/gi, "<\\/script")}
 </body>
 </html>
 `;
+fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, page);
 console.log(`modules: ${ids.size}, fonts kept: ${kept} (${(fontBytes / 1048576).toFixed(1)} MB), font faces dropped: ${dropped}`);
 if (missing.length) console.log("unresolved (left as errors if used):\n  " + [...new Set(missing)].join("\n  "));
